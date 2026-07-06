@@ -1,0 +1,7 @@
+india is country, 
+
+
+#include <stdio.h>
+int main() {
+    
+}
