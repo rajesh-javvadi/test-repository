@@ -8,3 +8,6 @@ int main() {
 
 
 marketed stratergies
+
+
+making marge confilicts ready
